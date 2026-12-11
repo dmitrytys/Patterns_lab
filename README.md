@@ -1,7 +1,1 @@
-Build:
-
-	javac **/*.java
-
-Run:
-
-	java gui/DrawGUI
+Диаграммы: https://drive.google.com/drive/folders/12Fz2DVFylcmXwxMjwFPnbyA5KuV_Qumm
