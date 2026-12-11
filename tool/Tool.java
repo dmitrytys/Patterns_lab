@@ -5,7 +5,7 @@ import java.util.Map;
 import model.shapes.Shape;
 
 
-public interface Tool {
+abstract class Tool {
     String id();
     String displayName();
     String iconPath();
