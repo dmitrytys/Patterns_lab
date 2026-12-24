@@ -1,11 +1,9 @@
 package tool;
 
 import java.util.Map;
-
 import model.shapes.Shape;
 
-
-abstract class Tool {
+public interface Tool {
     String id();
     String displayName();
     String iconPath();
