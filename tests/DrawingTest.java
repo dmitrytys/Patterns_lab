@@ -51,7 +51,7 @@ class DrawingTest {
         ShapesMoved moved = (ShapesMoved) events.get(1);
         assertEquals(5, moved.dx());
         assertEquals(5, moved.dy());
-        assertEquals(new Rect(0, 0, 20, 20), moved.affectedBounds());
+        assertEquals(new Rect(0, 0, 15, 15), moved.affectedBounds());
         StylesChanged styles = (StylesChanged) events.get(2);
         assertEquals(RgbaColor.BLACK, styles.changes().get(r).before().color());
         assertEquals(3, d.revision());
